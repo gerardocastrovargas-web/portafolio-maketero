@@ -278,13 +278,44 @@
                     <button data-filter="app"
                         class="filter-btn px-5 py-2 rounded-full text-sm font-semibold border border-white/10 text-slate-400 hover:text-white hover:border-accent/50 transition-all">Web
                         App</button>
+                    <button data-filter="lanzamiento"
+                        class="filter-btn px-5 py-2 rounded-full text-sm font-semibold border border-white/10 text-slate-400 hover:text-white hover:border-yellow-400/50 transition-all">Nuevo
+                        Lanzamiento</button>
                 </div>
 
                 <!-- Grid -->
                 <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-7" id="portfolio-grid">
 
+                    <!-- P11: MoonCheese -->
+                    <div class="portfolio-card group relative rounded-2xl overflow-hidden reveal ring-1 ring-white/10 hover:ring-yellow-400/50 hover:shadow-[0_0_30px_rgba(250,204,21,0.25)] transition-all duration-500 flex flex-col bg-surface/60"
+                        data-category="lanzamiento">
+                        <div class="relative overflow-hidden aspect-[16/10]">
+                            <img loading="lazy" src="img/p11_mooncheese.png" alt="MoonCheese - Queso para Nachos"
+                                class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700 ease-out">
+                            <div class="absolute inset-0 bg-gradient-to-t from-dark/80 to-transparent"></div>
+                            <span
+                                class="absolute top-4 right-4 px-2 py-1 bg-yellow-400/90 rounded-full text-xs font-bold text-dark">✨
+                                Nuevo</span>
+                        </div>
+                        <div class="p-6 flex flex-col flex-1">
+                            <h4 class="font-heading text-lg font-bold text-white mb-4">MoonCheese</h4>
+                            <div class="flex flex-wrap gap-2 mb-5">
+                                <span
+                                    class="px-2 py-1 bg-orange-500/10 text-orange-400 rounded text-xs font-medium border border-orange-500/20">HTML</span>
+                                <span
+                                    class="px-2 py-1 bg-blue-500/10 text-blue-400 rounded text-xs font-medium border border-blue-500/20">CSS</span>
+                                <span
+                                    class="px-2 py-1 bg-yellow-500/10 text-yellow-400 rounded text-xs font-medium border border-yellow-500/20">JavaScript</span>
+                            </div>
+                            <a href="https://www.mooncheese.com.mx/" target="_blank" rel="noopener"
+                                class="mt-auto flex items-center justify-center gap-2 w-full py-2.5 rounded-xl border border-white/10 text-sm font-semibold text-white hover:bg-yellow-400/20 hover:border-yellow-400/50 transition-all">
+                                Ver Proyecto <i class="fa-solid fa-arrow-up-right-from-square text-xs"></i>
+                            </a>
+                        </div>
+                    </div>
+
                     <!-- P9: Playa el Porvenir -->
-                    <div class="portfolio-card group relative rounded-2xl overflow-hidden reveal ring-1 ring-white/10 hover:ring-emerald-500/50 hover:shadow-[0_0_30px_rgba(16,185,129,0.25)] transition-all duration-500 flex flex-col bg-surface/60"
+                    <div class="portfolio-card group relative rounded-2xl overflow-hidden reveal reveal-delay-1 ring-1 ring-white/10 hover:ring-emerald-500/50 hover:shadow-[0_0_30px_rgba(16,185,129,0.25)] transition-all duration-500 flex flex-col bg-surface/60"
                         data-category="landing">
                         <div class="relative overflow-hidden aspect-[16/10]">
                             <img loading="lazy" src="img/p9_porvenir.png" alt="Playa el Porvenir"
@@ -312,7 +343,7 @@
                     </div>
 
                     <!-- P10: KamDesign Norte -->
-                    <div class="portfolio-card group relative rounded-2xl overflow-hidden reveal reveal-delay-1 ring-1 ring-white/10 hover:ring-lime-500/50 hover:shadow-[0_0_30px_rgba(132,204,22,0.25)] transition-all duration-500 flex flex-col bg-surface/60"
+                    <div class="portfolio-card group relative rounded-2xl overflow-hidden reveal reveal-delay-2 ring-1 ring-white/10 hover:ring-lime-500/50 hover:shadow-[0_0_30px_rgba(132,204,22,0.25)] transition-all duration-500 flex flex-col bg-surface/60"
                         data-category="landing">
                         <div class="relative overflow-hidden aspect-[16/10]">
                             <img loading="lazy" src="img/p10_kamdesign.jpg"
